@@ -4,7 +4,7 @@ As an EMT, I noticed that mishearing street names over the dispatch radio could 
 
 ## Real-World Application
 
-My partners and I used the tool on actual EMS calls to resolve unclear addresses more quickly. On one occasion, I identified the correct address before an experienced paramedic coworker.
+My partners and I used the tool on actual EMS calls to resolve unclear addresses more quickly.
 
 ## Lessons Learned
 
